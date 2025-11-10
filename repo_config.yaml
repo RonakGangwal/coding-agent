@@ -1,0 +1,30 @@
+# Configuration for the coding agent
+# Set the repository path that the agent will work with
+
+# Path to the repository root (can be absolute or relative to this config file)
+repo_path: "."
+
+# Optional: Default file extensions to search
+default_file_extensions:
+  - ".py"
+  - ".js"
+  - ".ts"
+  - ".jsx"
+  - ".tsx"
+  - ".java"
+  - ".cpp"
+  - ".c"
+  - ".go"
+  - ".rs"
+  - ".rb"
+  - ".php"
+
+# Optional: Ignore patterns (directories/files to skip)
+ignore_patterns:
+  - "__pycache__"
+  - ".git"
+  - "node_modules"
+  - ".venv"
+  - "venv"
+  - ".env"
+
